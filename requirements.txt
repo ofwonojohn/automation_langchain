@@ -1,0 +1,24 @@
+# Core email handling
+imaplib2
+
+# Environment variables
+python-dotenv
+
+# AI/LLM integration with Hugging Face
+litellm
+
+# HTTP requests (required for API calls)
+requests
+
+# Date/time handling
+python-dateutil
+
+# Optional but recommended: Enhanced email parsing
+email-validator
+
+# Optional: Better error handling and retries
+tenacity
+
+# Optional: For better JSON handling in responses
+ujson
+
